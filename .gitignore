@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+_test*.mjs
+*_test.mjs
+test_*.mjs
+test_calls.jsonl
+test_out.jsonl
+probe*.log
